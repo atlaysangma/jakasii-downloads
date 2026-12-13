@@ -28,9 +28,8 @@ attached to this repository's
    you downloaded the file from jakasii.com or this repository's Releases page.
 3. Open **JAKASII Code** from the Start menu.
 
-Installed copies check this repository for new releases and update
-themselves. The `alpha.yml` and `.blockmap` files attached to each release are
-used by that updater and do not need to be downloaded by hand.
+The `alpha.yml` and `.blockmap` files attached to each release are used by the
+app's updater. You do not need to download them.
 
 ## Status
 
